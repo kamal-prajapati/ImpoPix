@@ -1,0 +1,8 @@
+import { defineConfig } from "vite";
+import tailwindcss from "@tailwindcss/vite";
+export default defineConfig({
+  plugins: [tailwindcss()],
+  optimizeDeps: {
+    include: ["pdfjs-dist", "docx", "cfb", "jszip", "jspdf", "pdf-lib"],
+  },
+});
